@@ -14,13 +14,13 @@ cd evs_device_vendor_sdk
 git switch s100_v4.0.5
 
 # X5 SDK mini
-git switch V3.4.1_release
+git switch x5_v3.4.1
 ```
 
 | Platform | Branch | SDK root |
 | --- | --- | --- |
 | S100 | `s100_v4.0.5` | Repository root |
-| X5 | `V3.4.1_release` | Repository root |
+| X5 | `x5_v3.4.1` | Repository root |
 
 Each platform branch keeps the original vendor directory layout while retaining only the headers, sensor configurations, sample utilities, and link-time libraries used by the Hybrid Vision Toolkit.
 
